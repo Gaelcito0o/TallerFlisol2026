@@ -1,0 +1,6 @@
+name: flisol2026
+run-name: { ? { github.actor }}
+on:
+  workflow_dispatch:
+jobs:
+  primer-job:
